@@ -35,18 +35,18 @@ Thursday, June 2, 2016
 Enhance MegaRoster! Make the students editable, and add the ability to move them around in the list.
 
 ### Baseline Goal
-* Add a link that moves the student to the top of the list. Either change the behavior of the existing _promote_ link, or add a new _top_ link.
+Add a link that moves the student to the top of the list. Either change the behavior of the existing _promote_ link, or add a new _top_ link.
 
 ### Bonus Credit
-* Add links to move the student up and down the list, one spot at a time.
+Add links to move the student up and down the list, one spot at a time.
 
 ### Mega Bonus Credit
-* Disable the _up_ link when the student reaches the top, and disable the _down_ link when the student reaches the bottom.
+Disable the _up_ link when the student reaches the top, and disable the _down_ link when the student reaches the bottom.
 
 ### Super Mega Bonus Credit
-* Make the student name editable in place after it's added to the roster.
+Make the student name editable in place after it's added to the roster.
 
 ### Super Mega Bonus Credit Hyper Fighting
-* Make the student data persistent between page refreshes! That is, keep the students from disappearing every time the page is refreshed.
+Make the student data persistent between page refreshes! That is, keep the students from disappearing every time the page is refreshed.
 
 > **Hint**: Use `localStorage`.
