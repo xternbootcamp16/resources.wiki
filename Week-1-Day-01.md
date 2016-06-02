@@ -77,4 +77,4 @@ Display the color value _in the specified color_.
 
 > **Update**: [Solution](http://xternbootcamp16.github.io/firstjs-afternoon/)
 
-## [[Day 2: Objects and Functions|Week 01 Day 01]]
+## [[Day 2: Objects and Functions|Week 1 Day 01]]

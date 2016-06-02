@@ -74,4 +74,4 @@ Create a class roster.
 ### Super Mega Bonus Credit Hyper Fighting
 * Add a _promote_ link to every list item that draws a border around that item when clicked.
 
-## [[Day 3: jQuery|Week 01 Day 02]]
+## [[Day 3: jQuery|Week 1 Day 02]]
