@@ -47,6 +47,6 @@ Enhance MegaRoster! Make the students editable, and add the ability to move them
 * Make the student name editable in place after it's added to the roster.
 
 ### Super Mega Bonus Credit Hyper Fighting
-* Make the student data persistant between page refreshes! That is, keep the students in the list when the page is refreshed.
+* Make the student data persistent between page refreshes! That is, keep the students from disappearing every time the page is refreshed.
 
 > **Hint**: Use `localStorage`.
