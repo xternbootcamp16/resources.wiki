@@ -35,7 +35,7 @@ Thursday, June 2, 2016
 Enhance MegaRoster! Make the students editable, and add the ability to move them around in the list.
 
 ### Baseline Goal
-* Add a link that moves the student to the top of the list. Either change the behavior to the existing _promote_ link, or add a new _top_ link.
+* Add a link that moves the student to the top of the list. Either change the behavior of the existing _promote_ link, or add a new _top_ link.
 
 ### Bonus Credit
 * Add links to move the student up and down the list, one spot at a time.
