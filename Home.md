@@ -4,4 +4,6 @@ This is your day-by-day guide to Xtern Bootcamp: the topics, the presentations, 
 
 > If you're stuck, or if you want to learn all the gory details of a particular topic, start with [MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript), which is effectively the official documentation for JavaScript.
 
+> If you want a good book about JavaScript, check out [_Eloquent JavaScript_](http://eloquentjavascript.net/).
+
 ## [Start With Day 1](Week 1 Day 01)

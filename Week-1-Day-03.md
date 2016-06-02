@@ -1,1 +1,52 @@
 # Day 3: Putting the Pieces Together
+
+Thursday, June 2, 2016
+
+## Topics
+
+### Foundation
+* The grid system
+* Responsive design (changing style based on the window size)
+* Check out the [Foundation Cheat Sheet](https://sudheerdev.github.io/Foundation5CheatSheet/)
+
+### Functions as Methods
+* Methods calling methods (_e.g._ `megaRoster.addChild` calls `this.buildListItem`)
+* Binding: Manually setting the value of `this` with `bind`
+
+### Event Objects
+* `currentTarget`: The object on which the event occurred
+
+### DOM Manipulation
+* `parentElement`
+* `childNodes`
+* `firstChild`
+* `firstElementChild`
+* `insertBefore`
+
+### Project Organization
+* When to write a new function
+* Avoiding global variables
+
+## Presentations
+* [Day 2 review](https://www.dropbox.com/s/ggsme79tsim3cy8/03a%20Review%20-%20Objects%20and%20Functions.key?dl=0)
+
+## Homework: MegaRoster - now with even more mega
+
+Enhance MegaRoster! Make the students editable, and add the ability to move them around in the list.
+
+### Baseline Goal
+* Add a link that moves the student to the top of the list. Either change the behavior to the existing _promote_ link, or add a new _top_ link.
+
+### Bonus Credit
+* Add links to move the student up and down the list, one spot at a time.
+
+### Mega Bonus Credit
+* Disable the _up_ link when the student reaches the top, and disable the _down_ link when the student reaches the bottom.
+
+### Super Mega Bonus Credit
+* Make the student name editable in place after it's added to the roster.
+
+### Super Mega Bonus Credit Hyper Fighting
+* Make the student data persistant between page refreshes! That is, keep the students in the list when the page is refreshed.
+
+> **Hint**: Use `localStorage`.
