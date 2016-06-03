@@ -50,3 +50,5 @@ Make the student name editable in place after it's added to the roster.
 Make the student data persistent between page refreshes! That is, keep the students from disappearing every time the page is refreshed.
 
 > **Hint**: Use `localStorage`.
+
+## [[Day $: LocalStorage and More|Week 1 Day 04]]
