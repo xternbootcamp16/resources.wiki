@@ -45,6 +45,8 @@ Friday, June 3, 2016
 
 ## Homework
 
+Make MegaRoster even fancier!
+
 ### Baseline Goal
 * Make the student data persistent between page refreshes! That is, keep the students from disappearing every time the page is refreshed. (Use `localStorage`.)
 
