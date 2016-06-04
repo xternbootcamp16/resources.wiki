@@ -1,6 +1,7 @@
 # Day 3: `localStorage` and jQuery
+**Friday, June 3, 2016**
 
-Friday, June 3, 2016
+> [Solution to Thursday's homework: Editable MegaRoster](https://github.com/xternbootcamp16/megaroster-afternoon/tree/45eebfa3f35d9d617988d5c647ae737e4db16879)
 
 ## Topics
 

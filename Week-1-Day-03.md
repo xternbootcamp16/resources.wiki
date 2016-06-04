@@ -1,6 +1,7 @@
 # Day 3: Putting the Pieces Together
+**Thursday, June 2, 2016**
 
-Thursday, June 2, 2016
+> [Solution to Wednesday's homework: MegaRoster with delete and promote](https://github.com/xternbootcamp16/megaroster-afternoon/tree/dfa5fbf687e0eb39fe6e60837eda35778c7e860a)
 
 ## Topics
 

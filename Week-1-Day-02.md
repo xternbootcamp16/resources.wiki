@@ -1,6 +1,7 @@
 # Day 2: Objects and Functions
+**Wednesday, June 1, 2016**
 
-Wednesday, June 1, 2016
+> [Solution to Tuesday's homework: FirstJS (Basic Form)](http://xternbootcamp16.github.io/firstjs-afternoon/)
 
 ## Topics
 

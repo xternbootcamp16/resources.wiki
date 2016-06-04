@@ -1,6 +1,5 @@
 # Day 1: Introduction
-
-Tuesday, May 31, 2016
+**Tuesday, May 31, 2016**
 
 ## Topics
 * History of JavaScript and the Web
