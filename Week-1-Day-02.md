@@ -74,6 +74,6 @@ Create a class roster.
 ### Super Mega Bonus Credit Hyper Fighting
 * Add a _promote_ link to every list item that draws a border around that item when clicked.
 
-> **Update**: [Solution](https://github.com/xternbootcamp16/megaroster-afternoon)
+> **Update**: [Solution: MegaRoster with delete and promote](https://github.com/xternbootcamp16/megaroster-afternoon/tree/dfa5fbf687e0eb39fe6e60837eda35778c7e860a)
 
 ## [[Day 3: Putting the Pieces Together|Week 1 Day 03]]

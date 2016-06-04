@@ -51,4 +51,6 @@ Make the student data persistent between page refreshes! That is, keep the stude
 
 > **Hint**: Use `localStorage`.
 
+> **Update**: [Solution: Editable MegaRoster](https://github.com/xternbootcamp16/megaroster-afternoon/tree/45eebfa3f35d9d617988d5c647ae737e4db16879)
+
 ## [[Day $: LocalStorage and More|Week 1 Day 04]]

@@ -75,6 +75,6 @@ Output something like this:
 
 Display the color value _in the specified color_.
 
-> **Update**: [Solution](http://xternbootcamp16.github.io/firstjs-afternoon/)
+> **Update**: [Solution: FirstJS (Basic Form)](http://xternbootcamp16.github.io/firstjs-afternoon/)
 
 ## [[Day 2: Objects and Functions|Week 1 Day 02]]
