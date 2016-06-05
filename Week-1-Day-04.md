@@ -32,7 +32,7 @@
 
 > **Seriously**, if you're having any trouble with selectors, check out [CSS Diner](http://flukeout.github.io/) and [CSS Selector Game](http://toolness.github.io/css-selector-game/).
 
-### [Font Awesome](http://fontawesome.io/)**
+### [Font Awesome](http://fontawesome.io/)
 * [Examples](http://fontawesome.io/examples/)
 * [Icon list](http://fontawesome.io/icons/)
 * [Font Awesome intro](http://www.w3schools.com/icons/fontawesome_icons_intro.asp) on w3schools, including a live editor
