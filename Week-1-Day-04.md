@@ -1,4 +1,4 @@
-# Day 3: `localStorage` and jQuery
+# Day 4: `localStorage` and jQuery
 **Friday, June 3, 2016**
 
 > [Solution to Thursday's homework: Editable MegaRoster](https://github.com/xternbootcamp16/megaroster-afternoon/tree/45eebfa3f35d9d617988d5c647ae737e4db16879)
@@ -75,16 +75,24 @@ Make MegaRoster even fancier!
 
 > **Hint:** You'll want to keep track of the student data—just the data, not the HTML elements—in an array.
 
+**Solution**: [MegaRoster with localStorage](https://github.com/xternbootcamp16/megaroster/tree/7e826425584aae6ae72f7be20392fe13d5f0743d)
+
 ### Bonus Credit
 * Make the `edit`, `up`, etc. links look like buttons using Foundation styles.
 * Use Font-Awesome to make them even fancier.
 * Make it prettier to your heart's content.
 
+**Solution**: [MegaRoster HTML and CSS snippets](http://xternbootcamp16.github.io/megaroster/snippets.html)
+
 ### Mega Bonus Credit
 * Add a _favorite_ button that changes the appearance of the list item.
 * Make sure the _favorite_ status persists between page loads.
 
+**Solution**: Included in [MegaRoster with localStorage](https://github.com/xternbootcamp16/megaroster/tree/7e826425584aae6ae72f7be20392fe13d5f0743d)
+
 ### Super Mega Bonus Credit
 Convert it to jQuery (ideally in a separate branch). The good news is that jQuery is already available in your project, thanks to Foundation.
+
+**Solution**: [MegaRoster with jQuery](https://github.com/xternbootcamp16/megaroster/tree/jquery)
 
 ## [[Day 5: Ajax|Week 2 Day 05]]

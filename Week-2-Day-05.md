@@ -1,4 +1,4 @@
-# Day 3: Ajax
+# Day 5: Ajax
 **Friday, June 3, 2016**
 
 ## Topics
