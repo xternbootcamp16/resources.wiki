@@ -86,3 +86,5 @@ Make MegaRoster even fancier!
 
 ### Super Mega Bonus Credit
 Convert it to jQuery (ideally in a separate branch). The good news is that jQuery is already available in your project, thanks to Foundation.
+
+## [[Day 5: Ajax|Week 2 Day 05]]
