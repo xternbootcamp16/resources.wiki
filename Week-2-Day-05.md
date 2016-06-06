@@ -4,7 +4,14 @@
 ## Topics
 
 ### Deployment
-* Deploying to GitHub Pages
+* [Deploying to GitHub Pages](https://pages.github.com/)
+
+```shell
+$ git checkout -b gh-pages     # Create a new branch
+$ git push -u master gh-pages  # Push it to GitHub
+```
+
+Your site will be published at _username_.github.io/_repository_
 
 ### Ajax
 * [`jQuery.ajax()`](http://api.jquery.com/jQuery.ajax/)
@@ -39,7 +46,7 @@
 > Be sure to check out the excellent [jQuery API documentation](http://api.jquery.com/).
 
 ## Presentations
-* [GitHub Pages, jQuery, and Ajax]
+* [GitHub Pages, jQuery, and Ajax](https://www.dropbox.com/s/4wi1ca5gje1uic5/05%20Ajax.key?dl=0)
 
 ## Projects
 * [MegaRoster with localStorage](https://github.com/xternbootcamp16/megaroster)
