@@ -15,6 +15,7 @@ Your site will be published at _username_.github.io/_repository_
 
 ### Ajax
 * [`jQuery.ajax()`](http://api.jquery.com/jQuery.ajax/)
+  * [w3schools page and _Try It Yourself_ demo](http://www.w3schools.com/jquery/ajax_ajax.asp)
 * [JSONP](http://stackoverflow.com/questions/3839966/can-anyone-explain-what-jsonp-is-in-layman-terms)
 
 ### JavaScript Arrays
