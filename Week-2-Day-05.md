@@ -9,8 +9,6 @@
 ### Ajax
 * [`jQuery.ajax()`](http://api.jquery.com/jQuery.ajax/)
 * [JSONP](http://stackoverflow.com/questions/3839966/can-anyone-explain-what-jsonp-is-in-layman-terms)
-* [`person.json`](http://davestrus.com/data/roster.json)
-* [`people.json`](http://davestrus.com/data/people.json)
 
 ### JavaScript Arrays
 * [Array `map()`](http://www.w3schools.com/jsref/jsref_map.asp)
