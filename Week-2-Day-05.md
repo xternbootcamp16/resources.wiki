@@ -1,5 +1,5 @@
 # Day 5: Ajax
-**Friday, June 3, 2016**
+**Monday, June 6, 2016**
 
 ## Topics
 
@@ -90,3 +90,5 @@ Integrate the Mutant API with MegaRoster.
 Add [Pok&eacute;mon](https://pokeapi.co/docsv2/#pokemon), [Star Wars characters](https://swapi.co/documentation), [Marvel heroes](http://developer.marvel.com/), or something else with an existing API.
 
 > The Marvel API requires you to sign up for an API key.
+
+## [[Day 5: More Ajax|Week 2 Day 06]]
