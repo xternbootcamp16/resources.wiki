@@ -1,0 +1,26 @@
+# Day 7: More Ajax
+**Wednesday, June 7, 2016**
+
+## Topics
+
+### Ajax
+* Check out [Ajax with jQuery: A Beginner's Guide](http://www.elated.com/articles/ajax-with-jquery-a-beginners-guide/);
+* [GET vs. POST](http://www.w3schools.com/tags/ref_httpmethods.asp)
+
+## Presentations
+* [CRUD and REST](https://www.dropbox.com/s/b1jl8bzb2k2b2h9/07%20CRUD%20and%20REST.key?dl=0)
+
+## Projects
+* [jPokémon](https://github.com/xternbootcamp16/jmutants-afternoon/tree/pokemon)
+
+## Homework
+
+Create student rivalries with the [Xtern Roster API](https://xtern-roster.herokuapp.com/)
+
+There are two resources in this API:
+* [People](https://xtern-roster.herokuapp.com/people)
+* [Rosters](https://xtern-roster.herokuapp.com/rosters)
+
+Build an app that allows visitors to do the following:
+ * Create, read, update, and delete person records
+ * Create, read, update, and delete a person's rivalries with others

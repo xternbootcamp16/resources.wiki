@@ -59,6 +59,6 @@ Update existing mutant records.
 Integrate the Mutant API with MegaRoster.
 
 ### Super Mega Bonus Credit Hyper Fighting
-Add [Pok&eacute;mon](https://pokeapi.co/docsv2/#pokemon), [Star Wars characters](https://swapi.co/documentation), [Marvel heroes](http://developer.marvel.com/), or something else with an existing API.
+Add [Pok&eacute;mon](https://pokeapi.co/docsv2/#pokemon), [Star Wars characters](https://swapi.co/documentation), or something else with an existing API.
 
-> The Marvel API requires you to sign up for an API key.
+## [[Day 7: REST APIs|Week 2 Day 07]]

@@ -91,4 +91,4 @@ Add [Pok&eacute;mon](https://pokeapi.co/docsv2/#pokemon), [Star Wars characters]
 
 > The Marvel API requires you to sign up for an API key.
 
-## [[Day 5: More Ajax|Week 2 Day 06]]
+## [[Day 6: More Ajax|Week 2 Day 06]]
