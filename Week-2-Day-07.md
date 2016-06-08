@@ -22,7 +22,7 @@ Create student rivalries with the [Xtern Roster API](https://xtern-roster.heroku
 
 There are two resources in this API:
 * [People](https://xtern-roster.herokuapp.com/people)
-* [Rosters](https://xtern-roster.herokuapp.com/rosters)
+* [Rivalries](https://xtern-roster.herokuapp.com/rivalries)
 
 Build an app that allows visitors to do the following:
  * Create, read, update, and delete person records
