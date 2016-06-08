@@ -3,6 +3,9 @@
 
 ## Topics
 
+### REST
+* [Using HTTP Methods for RESTful Services](http://www.restapitutorial.com/lessons/httpmethods.html)
+
 ### Ajax
 * Check out [Ajax with jQuery: A Beginner's Guide](http://www.elated.com/articles/ajax-with-jquery-a-beginners-guide/);
 * [GET vs. POST](http://www.w3schools.com/tags/ref_httpmethods.asp)
