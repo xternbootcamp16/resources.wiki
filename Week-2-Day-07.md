@@ -1,5 +1,5 @@
-# Day 7: More Ajax
-**Wednesday, June 7, 2016**
+# Day 7: REST, Ajax, and Callbacks
+**Wednesday, June 8, 2016**
 
 ## Topics
 
@@ -27,3 +27,5 @@ There are two resources in this API:
 Build an app that allows visitors to do the following:
  * Create, read, update, and delete person records
  * Create, read, update, and delete a person's rivalries with others
+
+## [[Day 8: REST APIs, Group Projects|Week 2 Day 08]]
