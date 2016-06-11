@@ -31,3 +31,5 @@ Use these APIs or others as you see fit:
 * [Mutant School API](mutant-school.herokuapp.com/api/v1/mutants)
 * [Pok&eacute;mon API](http://pokeapi.co/api/v2/pokemon/)
 * [Star Wars API](https://swapi.co/documentation)
+
+## [[Day 9: Intro to Angular|Week 2 Day 09]]
