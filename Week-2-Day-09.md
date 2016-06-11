@@ -14,7 +14,7 @@ Acrobats: [source](https://github.com/xternbootcamp16/acrobats) | [live](http://
 ### Concepts
 * [Model-View-Controller (MVC) design pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
 * [Modules](https://docs.angularjs.org/guide/module) ([`angular.module('moduleName', [])`](https://docs.angularjs.org/api/ng/function/angular.module))
-* [Controllers]((https://docs.angularjs.org/guide/controller)) (`someModule.controller('ControllerName', function)`)
+* [Controllers](https://docs.angularjs.org/guide/controller) (`someModule.controller('ControllerName', function)`)
 * [Scope/`$scope`](https://docs.angularjs.org/guide/scope)
 
 ### Directives
